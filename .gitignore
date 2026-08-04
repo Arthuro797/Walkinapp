@@ -1,0 +1,26 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Xcode project user state (keep shared schemes)
+WalkIn/WalkIn.xcodeproj/project.xcworkspace/xcuserdata/
+WalkIn/WalkIn.xcodeproj/xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Fonts (third-party OFL binaries — see Resources/Fonts/README.md)
+WalkIn/WalkIn/Resources/Fonts/*.ttf
+WalkIn/WalkIn/Resources/Fonts/*.otf

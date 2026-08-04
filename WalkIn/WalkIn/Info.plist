@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>fr</string>
+	<key>CFBundleDisplayName</key>
+	<string>WalkIn</string>
+	<key>CFBundleName</key>
+	<string>WalkIn</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIUserInterfaceStyle</key>
+	<string>Dark</string>
+
+	<!-- HealthKit: precise, non-vague read reason (App Store requirement, README §8).
+	     Read-only, so NO NSHealthUpdateUsageDescription is declared. -->
+	<key>NSHealthShareUsageDescription</key>
+	<string>WalkIn lit vos pas et vos calories actives pour calculer vos points et votre classement de ligue. Aucune autre donnée de santé n'est lue, et aucune donnée de localisation n'est utilisée.</string>
+
+	<!-- Localization: French + English strings shipped from day one (README §10.7). -->
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>fr</string>
+		<string>en</string>
+	</array>
+
+	<!-- Custom fonts. The OFL .ttf binaries are not committed; drop them into
+	     Resources/Fonts and they are picked up automatically. See that folder's README. -->
+	<key>UIAppFonts</key>
+	<array>
+		<string>SpaceGrotesk-Medium.ttf</string>
+		<string>SpaceGrotesk-SemiBold.ttf</string>
+		<string>SpaceGrotesk-Bold.ttf</string>
+		<string>Inter-Regular.ttf</string>
+		<string>Inter-Medium.ttf</string>
+		<string>Inter-SemiBold.ttf</string>
+		<string>Inter-Bold.ttf</string>
+		<string>Inter-ExtraBold.ttf</string>
+	</array>
+
+	<!-- Deliberately NO location keys (NSLocation*UsageDescription): WalkIn never
+	     reads, requests or stores location. This is both a product and a review argument. -->
+</dict>
+</plist>
